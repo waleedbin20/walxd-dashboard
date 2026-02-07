@@ -1,0 +1,21 @@
+{
+  "currentDay": 1,
+  "totalDays": 30,
+  "campaignStart": "2026-02-08",
+  "stats": {
+    "postsPublished": 0,
+    "totalEngagement": 0,
+    "leadsGenerated": 0,
+    "targetLeads": 3
+  },
+  "drafts": [
+    {
+      "day": 1,
+      "date": "2026-02-08",
+      "theme": "Operational Efficiency",
+      "status": "ready",
+      "preview": "Is your team wasting hours on repetitive tasks? Here's a 3-step fix...",
+      "content": "𝗜𝘀 𝘆𝗼𝘂𝗿 𝘁𝗲𝗮𝗺 𝘄𝗮𝘀𝘁𝗶𝗻𝗴 𝗵𝗼𝘂𝗿𝘀 𝗼𝗻 𝗿𝗲𝗽𝗲𝘁𝗶𝘁𝗶𝘃𝗲 𝘁𝗮𝘀𝗸𝘀? 𝗛𝗲𝗿𝗲'𝘀 𝗮 𝟯-𝘀𝘁𝗲𝗽 𝗳𝗶𝘅.\n\nLast month, I worked with a manufacturing COO whose team was drowning in manual invoice processing.\n\n15 people.\n45 hours a month on data entry alone.\n\nSound familiar?\n\nHere's what we did:\n\n𝟭. 𝗔𝘂𝗱𝗶𝘁 𝘁𝗵𝗲 𝘄𝗼𝗿𝗸𝗳𝗹𝗼𝘄\nWe mapped every step. Took 1 hour.\nFound 3 bottlenecks eating 80% of the time.\n\n𝟮. 𝗔𝘂𝘁𝗼𝗺𝗮𝘁𝗲 𝘁𝗵𝗲 𝗿𝗲𝗽𝗲𝘁𝗶𝘁𝗶𝘃𝗲 𝗽𝗮𝗿𝘁𝘀\nUsed simple workflow automation (no fancy AI needed).\nSetup took 2 days.\n\n𝟯. 𝗧𝗿𝗮𝗶𝗻 𝗮𝗻𝗱 𝗶𝘁𝗲𝗿𝗮𝘁𝗲\nShowed the team the new flow, gathered feedback, adjusted.\nTotal time: 1 week.\n\nResult?\n📉 80% reduction in manual entry time.\n⚡ The team now focuses on exception handling and strategic work.\n\nThe lesson?\n\nYou don't need a complete overhaul.\n\nIdentify the 20% of tasks eating 80% of your time.\nFix those first.\n\nWhich step could save your team the most time? 👇\n\n#OperationalExcellence #ProcessImprovement #WorkflowAutomation"
+    }
+  ]
+}
