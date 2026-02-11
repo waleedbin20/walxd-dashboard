@@ -61,11 +61,7 @@ export function ThemeProvider({ children, defaultTheme = 'dark' }: ThemeProvider
     setThemeState(prev => prev === 'dark' ? 'light' : 'dark')
   }
 
-  // Prevent hydration mismatch by not rendering until mounted
-  if (!mounted) {
-    return <>{children}</>
-  }
-
+  // Provide context even when not mounted to avoid SSR issues
   return (
     <ThemeContext.Provider value={{ theme, setTheme, toggleTheme }}>
       {children}
