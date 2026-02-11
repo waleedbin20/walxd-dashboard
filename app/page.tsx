@@ -1,5 +1,6 @@
 import { AgentMemoryCard } from '@/components/dashboard/AgentMemoryCard'
-import { AgentObjectCard, AgentData } from '@/components/dashboard/AgentObjectCard'
+import { AgentObjectsList } from '@/components/dashboard/AgentObjectsList'
+import { AgentData } from '@/components/dashboard/AgentObjectCard'
 
 const sampleAgents: AgentData[] = [
   {
@@ -36,10 +37,9 @@ export default function Home() {
       
       <div className="mt-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
         <AgentMemoryCard />
-        
-        {sampleAgents.map((agent) => (
-          <AgentObjectCard key={agent.id} agentData={agent} />
-        ))}
+        <div className="md:col-span-2">
+          <AgentObjectsList agents={sampleAgents} />
+        </div>
       </div>
     </main>
   )
